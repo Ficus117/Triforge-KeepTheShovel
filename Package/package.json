@@ -1,0 +1,5 @@
+{
+  "license": "MIT",
+  "tags": ["items", "comfort"],
+  "changes": "1.1.0: digs up and down too; holes may hold rupees or a heart, with a drop rate you choose (1/8 to 8/8). 1.0.0: the shovel stays when Link gets the flute."
+}
