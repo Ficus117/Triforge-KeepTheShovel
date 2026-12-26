@@ -10,9 +10,20 @@ public sealed class KeepTheShovelMod : Mod
 {
     public override string Id => "KeepTheShovel";
     public override string Name => "Keep the Shovel";
-    public override Version Version => new(1, 1, 0);
+    public override Version Version => new(1, 1, 1);
     public override string Author => "Ficus117";
-    public override string Description => "The flute no longer takes the shovel away: once you have the flute, the shovel is an item of its own in the item menu. As on the Game Boy Advance, it also digs up and down and now and then finds rupees and hearts; you choose how often. Works in games already started.";
+    public override string Description =>
+        "Keep both the shovel and the flute: the flute no longer takes the shovel's place.\n" +
+        "\n" +
+        "- Once you have the flute, the shovel is an item of its own, on the second page of the item menu (go right past the last item). With the Enhanced inventory mod, it is in the ring.\n" +
+        "- Dig up and down too, not only to the sides.\n" +
+        "- Holes now and then hold a rupee or a heart. You choose how often in Options > Mods, from 1 hole in 8 (at first) to every hole.\n" +
+        "- Works in a game already started: if you have the flute, the shovel comes back at once.\n" +
+        "\n" +
+        "GOOD TO KNOW\n" +
+        "- The digging game keeps its own prizes.\n" +
+        "- With shuffled items, you have the shovel only if you really found it.\n" +
+        "- Digging up and down and finding things in holes are inspired by the Game Boy Advance version. The odds are this mod's own.";
 
     // Kept with the game file
     private const string Seen = "seen";                  // the file was looked at once
